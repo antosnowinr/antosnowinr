@@ -28,4 +28,4 @@ My most substantial work lives in private repositories. The projects pinned belo
 
 ## Credentials
 
-Claude Certified Architect – Foundations · Microsoft AZ-400 · AZ-204 · Postgraduate in AI & ML, UT Austin · B.Tech IT, Anna University
+Claude Certified Architect · Microsoft AZ-400 · AZ-204 · Postgraduate in AI & ML, UT Austin · B.Tech IT, Anna University
